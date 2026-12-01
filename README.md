@@ -1,6 +1,6 @@
 <div align="center">
 
-# LumanovOS
+# Lumanov Kernel
 
 **Sıfırdan yazılmış, yerli bir x86_64 işletim sistemi.**
 
@@ -16,6 +16,11 @@
 <img src="docs/ekran/masaustu.png" width="820" alt="LumanovOS masaüstü">
 
 </div>
+
+> **Bu depo artık "Lumanov Kernel".** Burası LumanovOS'un ilk hâli: önyükleyiciden çekirdeğe, LumFS dosya sisteminden
+> sürücülere kadar sıfırdan yazılmış çekirdek ve onun üstündeki masaüstü. Güncel **LumanovOS** gerçek bilgisayarlarda
+> sürücü desteği için Linux çekirdeği üzerinde çalışıyor ve ayrı depoda geliştiriliyor:
+> **[github.com/rglomen/lumanovos](https://github.com/rglomen/lumanovos)**. Bu çekirdek orada da `Kernel/` altında yaşamaya devam ediyor.
 
 ---
 
@@ -46,8 +51,8 @@ Türkçe klavye (TR-Q), Türkçe arayüz ve Türkçe karakterli yazı tipleri ba
 macOS ya da Linux'ta (Windows'ta **WSL** ile):
 
 ```sh
-git clone https://github.com/rglomen/LumanovOS.git
-cd LumanovOS
+git clone https://github.com/rglomen/lumanov-kernel.git
+cd lumanov-kernel
 make hazirla     # derleyiciyi (Zig 0.13) ve NASM'yi tools/ altına indirir
 make linux       # Firefox + Linux kütüphaneleri (~270 MB, isteğe bağlı)
 make             # build/lumanov.img
